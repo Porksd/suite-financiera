@@ -1,0 +1,123 @@
+#root {
+  /* max-width: 1280px; */
+  /* margin: 0 auto; */
+  /* padding: 2rem; */
+  /* text-align: center; */
+  height: 100vh;
+}
+
+/* Tooltip en sidebar colapsado */
+#sidebar.collapsed .sb-tooltip {
+  pointer-events: none;
+}
+div:hover > .sb-tooltip {
+  opacity: 1 !important;
+}
+
+/* ========================================
+   Sidebar — Secciones (logo, nav, user)
+   ======================================== */
+
+/* El Sider debe ocupar toda la altura y no permitir scroll propio */
+.ant-layout-sider {
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Override del contenedor interno del Sider de Ant Design para layout columnar */
+.ant-layout-sider-children {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Seccion de logo expandido */
+.sider-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  height: 56px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.sider-logo img {
+  height: 32px;
+  object-fit: contain;
+}
+
+/* Variante colapsada del logo */
+.sider-logo-collapsed {
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.sider-logo-collapsed img {
+  height: 28px;
+  width: 28px;
+}
+
+/* Wrapper del Menu de navegacion */
+.sider-nav {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Footer de usuario */
+.sider-user-footer {
+  padding: 10px 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  flex-shrink: 0;
+}
+
+/* Card clickeable del usuario */
+.sider-user-card {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 9px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: all 0.15s;
+  overflow: hidden;
+}
+
+.sider-user-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+/* Contenedor de texto del usuario */
+.sider-user-info {
+  overflow: hidden;
+  flex: 1;
+}
+
+/* Nombre del usuario */
+.sider-user-name {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Empresa/rol del usuario */
+.sider-user-role {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.45);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Variante colapsada de la card de usuario */
+.sider-user-card-collapsed {
+  justify-content: center;
+  padding: 8px;
+}

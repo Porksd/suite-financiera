@@ -1,0 +1,83 @@
+/* ============================================================
+   DESIGN TOKENS — Suite Financiera · Stareon
+   DARK MODE (default)
+============================================================ */
+:root {
+  --bg:          #080f1e;
+  --bg-card:     #0d1628;
+  --bg-card2:    #111b30;
+  --bg-input:    #0a1322;
+  --border:      rgba(233,195,73,.13);
+  --border-sub:  rgba(255,255,255,.07);
+  --text:        #dae2fd;
+  --text-dim:    #8fa0c0;
+  --text-inv:    #0a1020;
+  --gold:        #E9C349;
+  --gold-dim:    #c9a730;
+  --blue:        #1A56DB;
+  --blue-lt:     #5b9cff;
+  --green:       #34d399;
+  --red:         #ff5757;
+  --orange:      #f97316;
+  --purple:      #a78bfa;
+  --sidebar-w:   244px;
+  --sidebar-col: 64px;
+  --topbar-h:    56px;
+  --radius:      12px;
+
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* LIGHT MODE */
+[data-theme="light"] {
+  --bg:          #eef2f8;
+  --bg-card:     #ffffff;
+  --bg-card2:    #f4f7fc;
+  --bg-input:    #f0f4fa;
+  --border:      rgba(26,86,219,.13);
+  --border-sub:  rgba(0,0,0,.08);
+  --text:        #1a2540;
+  --text-dim:    #5a7092;
+  --text-inv:    #ffffff;
+  --gold:        #b08000;
+  --gold-dim:    #8a6200;
+  --blue:        #1A56DB;
+  --blue-lt:     #1d4ed8;
+  --green:       #059669;
+  --red:         #dc2626;
+  --orange:      #ea580c;
+  --purple:      #7c3aed;
+}
+
+/* ============================================================
+   RESET
+============================================================ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  display: flex;
+  transition: background .3s, color .3s;
+}
+
+a { text-decoration: none; color: inherit; }
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+
+/* Material Symbols helper */
+.ms {
+  font-family: 'Material Symbols Outlined';
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle;
+}
